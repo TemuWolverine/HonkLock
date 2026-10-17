@@ -65,8 +65,8 @@
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.25,
+          "thermal_relief_spoke_width": 1.0
         }
       },
       "diff_pair_dimensions": [
@@ -76,24 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "copper_edge_clearance|115825000|74050000|997d1b22-8a7f-49ab-8d6b-755560efe181|b3e72431-c622-425f-b50e-94df60e2f2a6",
-          ""
-        ],
-        [
-          "copper_edge_clearance|116075000|74050000|997d1b22-8a7f-49ab-8d6b-755560efe181|635c2dab-931b-497d-8387-dd22cd04a2aa",
-          ""
-        ],
-        [
-          "copper_edge_clearance|121425000|74050000|c2bcc817-c923-4296-b3b2-afea138009d3|88ab2f82-5897-4ab4-8275-670386e939db",
-          ""
-        ],
-        [
-          "copper_edge_clearance|121685684|74050000|c2bcc817-c923-4296-b3b2-afea138009d3|c2f2cbf3-b0db-49a1-8cfa-c79c2bc942d3",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -703,7 +686,7 @@
         "uuid": "17d32593-1410-4f8b-9a65-52b35e941e82"
       }
     ],
-    "used_designators": "U1-4,R1-7,J1,#PWR1-21,C1-9,SW1-4,USB1-2",
+    "used_designators": "U1-4,R1-7,J1,#PWR1-23,C1-9,SW1-4,USB1-2",
     "variants": []
   },
   "sheets": [
