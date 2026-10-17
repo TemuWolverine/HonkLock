@@ -2084,9 +2084,12 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_SPST"
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0)
+				(offset 1.016)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -2095,17 +2098,18 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "SW"
-				(at 0 3.175 0)
+				(at 1.27 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "SW_SPST"
-				(at 0 -2.54 0)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2115,7 +2119,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 0 0 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2126,6 +2130,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2136,7 +2151,7 @@
 					)
 				)
 			)
-			(property "Description" "Single Pole Single Throw (SPST) switch"
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2147,18 +2162,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "switch lever"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_SPST_0_0"
+			(symbol "SW_Push_0_1"
 				(circle
 					(center -2.032 0)
 					(radius 0.508)
@@ -2172,7 +2176,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 0.254) (xy 1.524 1.778)
+						(xy 0 1.27) (xy 0 3.048)
 					)
 					(stroke
 						(width 0)
@@ -2193,12 +2197,22 @@
 						(type none)
 					)
 				)
-			)
-			(symbol "SW_SPST_1_1"
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
-					(name "A"
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2216,7 +2230,7 @@
 				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
-					(name "B"
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2618,6 +2632,12 @@
 		(uuid "75fe67cd-0ea5-4ffa-8c2b-f59b502f586f")
 	)
 	(junction
+		(at 196.85 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77f8561f-b75d-43bb-a983-0af6a5a572ed")
+	)
+	(junction
 		(at 38.1 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2640,6 +2660,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3b1b015-f710-454c-ba0c-5914c7406417")
+	)
+	(junction
+		(at 179.07 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9888ed2-3f8d-4afe-848d-ca7bbbe6cb25")
 	)
 	(junction
 		(at 260.35 127)
@@ -2665,6 +2691,12 @@
 		(color 0 0 0 0)
 		(uuid "f341017a-05d1-4549-8263-28f0f8a57a68")
 	)
+	(junction
+		(at 196.85 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f78dc18a-a43e-45d5-b6dc-fc8512f2f2c2")
+	)
 	(no_connect
 		(at 71.12 40.64)
 		(uuid "23b61ac4-a2e1-41bc-8f31-f9f45a4b41c5")
@@ -2672,6 +2704,26 @@
 	(no_connect
 		(at 246.38 111.76)
 		(uuid "6908eb8e-f504-4b6c-beab-7892895eb92c")
+	)
+	(no_connect
+		(at 228.6 31.75)
+		(uuid "71b1062b-eea7-4e33-80fd-5e0086eb102f")
+	)
+	(no_connect
+		(at 228.6 29.21)
+		(uuid "8f7fa27a-5778-4791-88f3-472006a4825e")
+	)
+	(no_connect
+		(at 228.6 44.45)
+		(uuid "a0a275c0-4a5f-4636-a6a1-366d70a09692")
+	)
+	(no_connect
+		(at 208.28 34.29)
+		(uuid "ad6e3203-8d14-41f8-a607-27afa5f28821")
+	)
+	(no_connect
+		(at 228.6 46.99)
+		(uuid "d50cb7c3-8e99-4793-812b-70209d75f7fa")
 	)
 	(no_connect
 		(at 71.12 55.88)
@@ -2889,7 +2941,17 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 36.83) (xy 210.82 36.83)
+			(xy 266.7 118.11) (xy 260.35 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21cd8cc7-cd6b-4343-92f9-9de49e4109fb")
+	)
+	(wire
+		(pts
+			(xy 240.03 36.83) (xy 228.6 36.83)
 		)
 		(stroke
 			(width 0)
@@ -2899,7 +2961,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 39.37) (xy 229.87 39.37)
+			(xy 228.6 39.37) (xy 247.65 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2916,6 +2978,16 @@
 			(type default)
 		)
 		(uuid "2a91b4ea-28c7-4fb2-a598-5ed0086360c2")
+	)
+	(wire
+		(pts
+			(xy 194.31 46.99) (xy 196.85 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "315135a3-1860-4139-9ffd-79a4fb416886")
 	)
 	(wire
 		(pts
@@ -2939,7 +3011,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 34.29) (xy 222.25 34.29)
+			(xy 228.6 34.29) (xy 240.03 34.29)
 		)
 		(stroke
 			(width 0)
@@ -3019,6 +3091,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 60.96) (xy 196.85 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43c567c8-9a55-4693-829e-8b040cdf93f0")
+	)
+	(wire
+		(pts
 			(xy 34.29 107.95) (xy 41.91 107.95)
 		)
 		(stroke
@@ -3039,7 +3121,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 36.83) (xy 190.5 36.83)
+			(xy 194.31 36.83) (xy 208.28 36.83)
 		)
 		(stroke
 			(width 0)
@@ -3089,6 +3171,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 60.96) (xy 187.96 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a83fe0a-5d33-4cdb-93b0-f7db2f307ea3")
+	)
+	(wire
+		(pts
 			(xy 252.73 127) (xy 260.35 127)
 		)
 		(stroke
@@ -3129,6 +3221,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 72.39) (xy 185.42 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56882d0e-a52d-498e-95d2-f93112c2fb6f")
+	)
+	(wire
+		(pts
 			(xy 41.91 118.11) (xy 41.91 120.65)
 		)
 		(stroke
@@ -3136,6 +3238,16 @@
 			(type default)
 		)
 		(uuid "5af080fb-19fe-4782-9c77-6aab086cee41")
+	)
+	(wire
+		(pts
+			(xy 196.85 46.99) (xy 196.85 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b8ffd74-2b39-4735-be28-128ad1dddb83")
 	)
 	(wire
 		(pts
@@ -3149,7 +3261,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 26.67) (xy 219.71 26.67)
+			(xy 228.6 26.67) (xy 237.49 26.67)
 		)
 		(stroke
 			(width 0)
@@ -3199,7 +3311,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 39.37) (xy 190.5 39.37)
+			(xy 194.31 39.37) (xy 208.28 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3246,6 +3358,16 @@
 			(type default)
 		)
 		(uuid "744f11c3-7d58-44cf-82c8-29aa5d471c59")
+	)
+	(wire
+		(pts
+			(xy 179.07 31.75) (xy 208.28 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75411440-cac4-4a20-8881-54771783d5c8")
 	)
 	(wire
 		(pts
@@ -3329,7 +3451,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 69.85) (xy 187.96 49.53)
+			(xy 204.47 69.85) (xy 204.47 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3339,13 +3461,23 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 118.11) (xy 260.35 119.38)
+			(xy 266.7 118.11) (xy 266.7 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "934fd0e1-d5c8-4aa5-9f41-b898e8e419cd")
+	)
+	(wire
+		(pts
+			(xy 179.07 45.72) (xy 179.07 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "936bf790-789c-435e-ae91-e7135bc5fb44")
 	)
 	(wire
 		(pts
@@ -3379,7 +3511,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 49.53) (xy 190.5 49.53)
+			(xy 204.47 49.53) (xy 208.28 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3389,7 +3521,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 44.45) (xy 190.5 44.45)
+			(xy 194.31 44.45) (xy 208.28 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3399,7 +3531,17 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 31.75) (xy 190.5 31.75)
+			(xy 184.15 72.39) (xy 184.15 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4b99e86-7eb4-4080-9b8b-b168134f7bb0")
+	)
+	(wire
+		(pts
+			(xy 173.99 31.75) (xy 179.07 31.75)
 		)
 		(stroke
 			(width 0)
@@ -3559,7 +3701,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 29.21) (xy 190.5 29.21)
+			(xy 166.37 29.21) (xy 208.28 29.21)
 		)
 		(stroke
 			(width 0)
@@ -3619,7 +3761,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 41.91) (xy 229.87 41.91)
+			(xy 228.6 41.91) (xy 247.65 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3629,13 +3771,33 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 46.99) (xy 190.5 46.99)
+			(xy 208.28 46.99) (xy 196.85 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e51d5d28-eede-400d-9f2a-e3473767d5d3")
+		(uuid "e4443d50-f3c5-47a7-85af-b4322ba6707b")
+	)
+	(wire
+		(pts
+			(xy 195.58 72.39) (xy 196.85 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6614b82-9d62-46db-85da-991945ac653b")
+	)
+	(wire
+		(pts
+			(xy 266.7 127) (xy 260.35 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e98718af-b418-4782-b1c5-e039db4f4ba4")
 	)
 	(wire
 		(pts
@@ -3679,7 +3841,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 41.91) (xy 190.5 41.91)
+			(xy 194.31 41.91) (xy 208.28 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3709,7 +3871,17 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 49.53) (xy 210.82 49.53)
+			(xy 179.07 31.75) (xy 179.07 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa5b96b4-4af1-4544-b7ad-8beb97a719e5")
+	)
+	(wire
+		(pts
+			(xy 240.03 49.53) (xy 228.6 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3753,7 +3925,7 @@
 	)
 	(global_label "GDO2"
 		(shape input)
-		(at 186.69 36.83 180)
+		(at 194.31 36.83 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3763,7 +3935,7 @@
 		)
 		(uuid "108ba199-1523-4862-9202-840871b1ed28")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.6248 36.83 0)
+			(at 186.2448 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3825,7 +3997,7 @@
 	)
 	(global_label "USB_P"
 		(shape input)
-		(at 229.87 39.37 0)
+		(at 247.65 39.37 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3835,7 +4007,7 @@
 		)
 		(uuid "25c2d135-b62a-49f6-82d6-8d642358b067")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.9028 39.37 0)
+			(at 256.6828 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3873,7 +4045,7 @@
 	)
 	(global_label "RX_EN"
 		(shape input)
-		(at 186.69 46.99 180)
+		(at 194.31 46.99 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3883,7 +4055,7 @@
 		)
 		(uuid "38a81efb-a3bb-427c-ab0e-3e0687410822")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.7782 46.99 0)
+			(at 185.3982 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3969,7 +4141,7 @@
 	)
 	(global_label "GDO0"
 		(shape input)
-		(at 186.69 39.37 180)
+		(at 194.31 39.37 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3979,7 +4151,7 @@
 		)
 		(uuid "848f4666-45d8-4bec-97f5-4fd667732b4a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.6248 39.37 0)
+			(at 186.2448 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3993,7 +4165,7 @@
 	)
 	(global_label "CS"
 		(shape input)
-		(at 186.69 41.91 180)
+		(at 194.31 41.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4003,7 +4175,7 @@
 		)
 		(uuid "8bd3dd08-8ffb-45e5-87ee-faf40c481999")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.2253 41.91 0)
+			(at 188.8453 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4041,7 +4213,7 @@
 	)
 	(global_label "TX_EN"
 		(shape input)
-		(at 186.69 44.45 180)
+		(at 194.31 44.45 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4051,7 +4223,7 @@
 		)
 		(uuid "96efdba4-6793-4f7c-8b04-f855e0fa4be3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.0806 44.45 0)
+			(at 185.7006 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4065,7 +4237,7 @@
 	)
 	(global_label "MOSI"
 		(shape input)
-		(at 222.25 49.53 0)
+		(at 240.03 49.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4075,7 +4247,7 @@
 		)
 		(uuid "9e744170-3cac-44ac-8c6a-3d20841bdcd1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.8314 49.53 0)
+			(at 247.6114 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4089,7 +4261,7 @@
 	)
 	(global_label "MISO"
 		(shape input)
-		(at 222.25 34.29 0)
+		(at 240.03 34.29 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4099,7 +4271,7 @@
 		)
 		(uuid "b792e272-5f31-4c70-9b82-2f78ea0bc52a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.8314 34.29 0)
+			(at 247.6114 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4137,7 +4309,7 @@
 	)
 	(global_label "SCK"
 		(shape input)
-		(at 222.25 36.83 0)
+		(at 240.03 36.83 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4147,7 +4319,7 @@
 		)
 		(uuid "d50425d5-19ac-420d-b7b1-0065b7d5b788")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.9847 36.83 0)
+			(at 246.7647 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4233,7 +4405,7 @@
 	)
 	(global_label "USB_N"
 		(shape input)
-		(at 229.87 41.91 0)
+		(at 247.65 41.91 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4243,7 +4415,7 @@
 		)
 		(uuid "ee4f9ebe-e2c5-4434-aa31-0830f3cc9bbf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.9633 41.91 0)
+			(at 256.7433 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4516,6 +4688,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 179.07 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "142a7c1c-743c-403c-ac4d-17173e6ef0eb")
+		(property "Reference" "#PWR020"
+			(at 179.07 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 179.07 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 179.07 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d205617b-17be-4c09-b438-f6dbd3a37e4d")
+		)
+		(instances
+			(project "HonklockGateway"
+				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:GND")
 		(at 73.66 76.2 0)
 		(unit 1)
@@ -4759,7 +5009,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.71 26.67 0)
+		(at 237.49 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4770,7 +5020,7 @@
 		(fields_autoplaced yes)
 		(uuid "2b639348-4339-4840-9bfe-86564d4cddd8")
 		(property "Reference" "#PWR06"
-			(at 219.71 33.02 0)
+			(at 237.49 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4781,7 +5031,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 222.25 27.9399 0)
+			(at 240.03 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4792,7 +5042,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 26.67 0)
+			(at 237.49 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4803,7 +5053,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 26.67 0)
+			(at 237.49 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4814,7 +5064,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 26.67 0)
+			(at 237.49 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4916,7 +5166,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 260.35 123.19 0)
+		(at 266.7 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4927,7 +5177,7 @@
 		(fields_autoplaced yes)
 		(uuid "33c2ed22-b453-4954-8818-42042861cb5d")
 		(property "Reference" "C5"
-			(at 264.16 121.9199 0)
+			(at 270.51 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4938,7 +5188,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 264.16 124.4599 0)
+			(at 270.51 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4949,7 +5199,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 261.3152 127 0)
+			(at 267.6652 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4960,7 +5210,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 123.19 0)
+			(at 266.7 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4971,7 +5221,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 260.35 123.19 0)
+			(at 266.7 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5150,6 +5400,97 @@
 			(project "HonklockGateway"
 				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-Resistor:R")
+		(at 193.04 60.96 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49c29dd3-7209-4f5a-a254-65a560c6e7cd")
+		(property "Reference" "R7"
+			(at 193.04 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 193.04 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 193.04 56.388 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 194.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 193.04 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PROD_ID" "RES-07856"
+			(at 193.04 54.102 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7c160235-37e9-4d6b-8d32-0e04fe91fc13")
+		)
+		(pin "1"
+			(uuid "69b57e38-61f1-4597-b0e0-f234d134277a")
+		)
+		(instances
+			(project "HonklockGateway"
+				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -5739,6 +6080,244 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 184.15 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93b6ef74-5bc8-4cdc-bb81-84ddda232c6a")
+		(property "Reference" "#PWR012"
+			(at 184.15 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 184.15 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b26d7161-de41-4460-9cfe-b32a567b1584")
+		)
+		(instances
+			(project "HonklockGateway"
+				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 187.96 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "978726d0-fb4b-473a-8067-afc809cbfb09")
+		(property "Reference" "#PWR021"
+			(at 191.77 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 182.88 63.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 187.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8bc5a9c-ee11-4822-8372-87b51ae649b1")
+		)
+		(instances
+			(project "HonklockGateway"
+				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 179.07 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b9ec188-5bff-400e-8767-d5c24b393f80")
+		(property "Reference" "SW3"
+			(at 180.34 39.3699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Reset"
+			(at 180.34 41.9099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
+			(at 173.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 179.07 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6146bb78-356f-47e8-85c1-2aaba11ad974")
+		)
+		(pin "1"
+			(uuid "5b5f4570-53ae-42de-94aa-da73cd7dc176")
+		)
+		(instances
+			(project "HonklockGateway"
+				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 90.17 67.31 180)
 		(unit 1)
@@ -6226,7 +6805,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 187.96 69.85 0)
+		(at 204.47 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6237,7 +6816,7 @@
 		(fields_autoplaced yes)
 		(uuid "b6e704fb-ccca-4a75-8dab-2b17128e9bd2")
 		(property "Reference" "#PWR04"
-			(at 187.96 76.2 0)
+			(at 204.47 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6248,7 +6827,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 187.96 74.93 0)
+			(at 204.47 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6258,7 +6837,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 69.85 0)
+			(at 204.47 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6269,7 +6848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 69.85 0)
+			(at 204.47 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6280,7 +6859,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 187.96 69.85 0)
+			(at 204.47 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6466,88 +7045,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_SPST")
-		(at 261.62 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c4c5684b-e4af-43db-bf83-20bbf1ccfb5d")
-		(property "Reference" "SW2"
-			(at 261.62 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_SPST"
-			(at 261.62 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
-			(at 261.62 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 261.62 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 261.62 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a257299e-074b-41d3-9278-24eba4b020ba")
-		)
-		(pin "2"
-			(uuid "a50ea460-67cd-4e6d-a7a2-be6551864e10")
-		)
-		(instances
-			(project "HonklockGateway"
-				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "EasyEDA_Lib:ESP32-C3-WROOM-02-N4(4MB)")
-		(at 200.66 38.1 0)
+		(at 218.44 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6558,7 +7057,7 @@
 		(fields_autoplaced yes)
 		(uuid "c93a9965-8656-4e07-847f-1a1580868cab")
 		(property "Reference" "U1"
-			(at 200.66 21.59 0)
+			(at 218.44 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6568,7 +7067,7 @@
 			)
 		)
 		(property "Value" "2.4GHz"
-			(at 200.66 38.1 0)
+			(at 218.44 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6579,7 +7078,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA_Lib:BULETM-SMD_ESPRESSIF_ESP32-C3-WROOM-02-N4-4MB"
-			(at 200.66 38.1 0)
+			(at 218.44 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6590,7 +7089,7 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/ESP32-C3-WROOM-02-N4/3281215.html"
-			(at 200.66 38.1 0)
+			(at 218.44 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6601,7 +7100,7 @@
 			)
 		)
 		(property "Description" "Utilized IC / Part:ESP32-C3 Chip Wireless Standard:Bluetooth5.0 Interface Type:I2S；I2C；JTAG；UART；USB；SPI Frequency:2.4GHz Antenna Type:On-board PCB Antenna Output Power:20.5dBm Output Power:20.5dBm Voltage - Supply:3V~3.6V Voltage - Supply:3V~3.6V Receive"
-			(at 200.66 38.1 0)
+			(at 218.44 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6612,7 +7111,7 @@
 			)
 		)
 		(property "Manufacturer Part" "ESP32-C3-WROOM-02-N4"
-			(at 200.66 38.1 0)
+			(at 218.44 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6623,7 +7122,7 @@
 			)
 		)
 		(property "Manufacturer" "ESPRESSIF(乐鑫)"
-			(at 200.66 38.1 0)
+			(at 218.44 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6634,7 +7133,7 @@
 			)
 		)
 		(property "Supplier Part" "C2934560"
-			(at 200.66 38.1 0)
+			(at 218.44 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6645,7 +7144,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 200.66 38.1 0)
+			(at 218.44 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6656,7 +7155,7 @@
 			)
 		)
 		(property "LCSC Part Name" "不带固件 2.4GHz Wi-Fi（802.11b/g/n）+ 蓝牙5模组"
-			(at 200.66 38.1 0)
+			(at 218.44 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6883,6 +7382,86 @@
 			(project "HonklockGateway"
 				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 190.5 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "de82f498-eb3b-448e-a7fc-5f5bdf4deec4")
+		(property "Reference" "SW4"
+			(at 190.5 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Boot"
+			(at 190.5 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
+			(at 190.5 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 190.5 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4174321f-0a02-4e5b-a52b-f42acaa46377")
+		)
+		(pin "1"
+			(uuid "18ed7c2b-2ecf-4f29-add2-b9bb59ed6675")
+		)
+		(instances
+			(project "HonklockGateway"
+				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
+					(reference "SW4")
 					(unit 1)
 				)
 			)
@@ -7120,86 +7699,6 @@
 			(project "HonklockGateway"
 				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPST")
-		(at 260.35 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f36d4589-3961-4d88-9861-9940c15894a3")
-		(property "Reference" "SW1"
-			(at 260.35 31.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_SPST"
-			(at 260.35 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
-			(at 260.35 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 260.35 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ae272fac-68a8-4b11-aa11-9398c67a4ae5")
-		)
-		(pin "2"
-			(uuid "91e8aa7a-d938-417a-93ea-72942573bab5")
-		)
-		(instances
-			(project "HonklockGateway"
-				(path "/17d32593-1410-4f8b-9a65-52b35e941e82"
-					(reference "SW1")
 					(unit 1)
 				)
 			)
