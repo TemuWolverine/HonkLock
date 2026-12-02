@@ -46,3 +46,4 @@ PCB/production/
 PCB/Mainboard/production/
 PCB/SensorBoard/production/
 Gateway/.esphome/
+PCB/Gateway/production/

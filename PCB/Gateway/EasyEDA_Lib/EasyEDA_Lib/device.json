@@ -1,0 +1,943 @@
+{
+    "devices": {
+        "53ec5e112a3f4d35b9b8aafef6c706d7": {
+            "uuid": "53ec5e112a3f4d35b9b8aafef6c706d7",
+            "attributes": {
+                "LCSC Part Name": "3.9*3*2mm \u7acb\u8d34 \u8f7b\u89e6\u5f00\u5173",
+                "Supplier Part": "C720477",
+                "Manufacturer": "XUNPU(\u8baf\u666e)",
+                "Manufacturer Part": "TS-1088-AR02016",
+                "Supplier Footprint": "SMD,4x3mm",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/TS-1088-AR02016/763484.html",
+                "Supplier": "LCSC",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "6abe1dddbd3443debe9ddd7e205967c4",
+                "Designator": "SW?",
+                "Footprint": "2ec66f0773b84a52891163c4b1887931",
+                "3D Model": "305d1c5953df46c2be38ec48c2aa1876",
+                "3D Model Title": "SW-SMD_L3.9-W2.9-H2.0-LS4.8",
+                "3D Model Transform": "188.976,114.174,0,0,0,0,0,0,0",
+                "Circuit": "SPST",
+                "Actuator Style": "Round Button",
+                "Operating Force": "1.6N",
+                "Mounting Type": "Surface Mount,Vertical",
+                "Length": "3.9mm",
+                "Width": "3mm",
+                "Switch Height": "2mm",
+                "with Bracket": "Without Bracket",
+                "Contact Current": "50mA",
+                "Voltage Rating": "12V",
+                "Actuator/Cap Color": "Black",
+                "With Lamp": "-",
+                "IP Rating": "-",
+                "Termination Style": "SMD(SMT) Tab",
+                "Life": "100,000 cycles",
+                "Operating Temperature": "-30\u2103~+80\u2103",
+                "Name": "={Manufacturer Part}",
+                "Description": "Circuit:SPST Actuator Style:Round Button Operating Force:1.6N Mounting Type:Surface Mount,Vertical Length:3.9mm Width:3mm Switch Height:2mm with Bracket:Without Bracket Contact Current:50mA Voltage Rating:12V Actuator/Cap Color:Black With Lamp:- IP Rating"
+            },
+            "createTime": 1648891184,
+            "created_at": "2022-04-02 09:19:44",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "description": "Circuit:SPST Actuator Style:Round Button Operating Force:1.6N Mounting Type:Surface Mount,Vertical Length:3.9mm Width:3mm Switch Height:2mm with Bracket:Without Bracket Contact Current:50mA Voltage Rating:12V Actuator/Cap Color:Black With Lamp:- IP Rating",
+            "display_title": "TS-1088-AR02016",
+            "footprint_type": 4,
+            "images": [
+                "https://alimg.szlcsc.com/upload/public/product/middle/20250918/9AF53489CAAD171E3A387F9DD9E1D50B.jpg"
+            ],
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "product_code": "C720477",
+            "project_uuid": "",
+            "source": "",
+            "symbol_type": 2,
+            "tags": {
+                "parent_tag": {
+                    "uuid": "a9df415b8cf84021b9c78933af83098d",
+                    "name": "Switches",
+                    "name_cn": "\u6309\u952e/\u5f00\u5173"
+                },
+                "child_tag": {
+                    "uuid": "b627f1e88fad4dc0a2871114f948b46f",
+                    "name": "Tactile Switches",
+                    "name_cn": "\u8f7b\u89e6\u5f00\u5173"
+                }
+            },
+            "ticket": 415,
+            "title": "ts-1088-ar02016",
+            "updateTime": 1672393206,
+            "updated_at": "2026-10-17 20:33:37",
+            "version": 1672393206896,
+            "isFavorite": false,
+            "symbol": {
+                "uuid": "6abe1dddbd3443debe9ddd7e205967c4",
+                "display_title": "TS-1088-AR02016",
+                "title": "ts-1088-ar02016"
+            },
+            "footprint": {
+                "uuid": "2ec66f0773b84a52891163c4b1887931",
+                "display_title": "SW-SMD_L3.9-W3.0-P4.45",
+                "title": "sw-smd_l3.9-w3.0-p4.45"
+            }
+        },
+        "4c3e506b83be41f0b2cc74a060495481": {
+            "uuid": "4c3e506b83be41f0b2cc74a060495481",
+            "attributes": {
+                "LCSC Part Name": "Type-C \u6bcd \u5f2f\u63d2",
+                "Supplier Part": "C36936564",
+                "Manufacturer": "BXCONN(\u5b9d\u8baf)",
+                "Manufacturer Part": "UC23-0B16F00P11",
+                "Supplier Footprint": "\u5f2f\u63d2",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/UC23-0B16F00P11/38663640.html",
+                "Supplier": "LCSC",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "c39677ea534f42f59666fdd256c9227c",
+                "Designator": "USB?",
+                "Footprint": "4fe7dc05b8d3420d8a3a8dc8bcf6da50",
+                "3D Model": "da83e1dccef046bbaf5f6d855cfce5cd",
+                "3D Model Title": "USB-C-TH_UC23-0B16F00P11",
+                "3D Model Transform": "351.9678,375.69878,0,0,0,0,0.002,-68.581,-98.425",
+                "Connector Type": "Type-C",
+                "Gender": "Female",
+                "Mounting Type": "Right Angle",
+                "Number of Contacts": "16P",
+                "Number of Ports": "1",
+                "Current Rating-Power": "3A",
+                "Voltage Rating": "20V",
+                "Connect-Disconnect Life": "10,000 cycles",
+                "Length": "9.17mm",
+                "Detection color": "Black",
+                "Operating Temperature": "-45\u2103~+85\u2103",
+                "Name": "={Manufacturer Part}",
+                "Description": "Connector Type:Type-C Gender:Female Mounting Type:Right Angle Number of Contacts:16P Number of Ports:1 Current Rating-Power:3A Voltage Rating:20V Connect-Disconnect Life:10,000 cycles Length:9.17mm Detection color:Black Operating Temperature:-45\u2103~+85\u2103 Ope"
+            },
+            "createTime": 1739096405,
+            "created_at": "2025-02-09 10:20:05",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "custom_tags": "",
+            "description": "Connector Type:Type-C Gender:Female Mounting Type:Right Angle Number of Contacts:16P Number of Ports:1 Current Rating-Power:3A Voltage Rating:20V Connect-Disconnect Life:10,000 cycles Length:9.17mm Detection color:Black Operating Temperature:-45\u2103~+85\u2103 Ope",
+            "display_title": "UC23-0B16F00P11",
+            "footprint_type": 4,
+            "images": [
+                "https://alimg.szlcsc.com/upload/public/product/middle/20240813/EE270D9445E6414A1FD460770AF1669E.jpg"
+            ],
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "product_code": "C36936564",
+            "project_uuid": "",
+            "source": "",
+            "symbol_type": 2,
+            "tags": {
+                "parent_tag": {
+                    "uuid": "94725d407df54b2eaf6e9a8449ac9c87",
+                    "name": "Connectors",
+                    "name_cn": "\u8fde\u63a5\u5668"
+                },
+                "child_tag": {
+                    "uuid": "8e328c78e1434a03b9e4458b9324602d",
+                    "name": "USB Connectors",
+                    "name_cn": "USB\u8fde\u63a5\u5668"
+                }
+            },
+            "ticket": 311,
+            "title": "uc23-0b16f00p11",
+            "updateTime": 1739096405,
+            "updated_at": "2026-10-17 19:50:14",
+            "version": "",
+            "isFavorite": false,
+            "symbol": {
+                "uuid": "c39677ea534f42f59666fdd256c9227c",
+                "display_title": "UC23-0B16F00P11",
+                "title": "uc23-0b16f00p11"
+            },
+            "footprint": {
+                "uuid": "4fe7dc05b8d3420d8a3a8dc8bcf6da50",
+                "display_title": "USB-C-TH_UC23-0B16F00P11",
+                "title": "usb-c-th_uc23-0b16f00p11"
+            }
+        },
+        "8ebafba7be8343ac8757bcd57227df99": {
+            "uuid": "8ebafba7be8343ac8757bcd57227df99",
+            "attributes": {
+                "LCSC Part Name": "\u4e0d\u5e26\u56fa\u4ef6 2.4GHz Wi-Fi\uff08802.11b/g/n\uff09+ \u84dd\u72595\u6a21\u7ec4",
+                "Supplier Part": "C2934560",
+                "Manufacturer": "ESPRESSIF(\u4e50\u946b)",
+                "Manufacturer Part": "ESP32-C3-WROOM-02-N4",
+                "Supplier Footprint": "SMD,20x18mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/ESP32-C3-WROOM-02-N4/3281215.html",
+                "Supplier": "LCSC",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "21a9682bf3aa455d992d82689b055556",
+                "Designator": "U?",
+                "Footprint": "5e4bf923d404429a8a8e2ee34fabcdf8",
+                "3D Model": "135cc61ed23e4cbe80ba2da6966e1a82",
+                "3D Model Title": "BULETM-SMD_ESPRESSIF_ESP32-C3-WROOM-02-N4-4MB",
+                "3D Model Transform": "709.4474,787.4,0,0,0,0,-0.001,122.048,0",
+                "Utilized IC / Part": "ESP32-C3 Chip",
+                "Wireless Standard": "Bluetooth5.0",
+                "Interface Type": "I2S\uff1bI2C\uff1bJTAG\uff1bUART\uff1bUSB\uff1bSPI",
+                "Value": "2.4GHz",
+                "Antenna Type": "On-board PCB Antenna",
+                "Output Power": "20.5dBm",
+                "Voltage - Supply": "3V~3.6V",
+                "Receive  Current": "82mA",
+                "Send  Current": "345mA",
+                "Sensitivity": "-105dBm",
+                "Operating Temperature": "-40\u2103~+85\u2103",
+                "Features": "Integrated Bluetooth function\uff1bSupport USB interface",
+                "Name": "={Value}",
+                "Description": "Utilized IC / Part:ESP32-C3 Chip Wireless Standard:Bluetooth5.0 Interface Type:I2S\uff1bI2C\uff1bJTAG\uff1bUART\uff1bUSB\uff1bSPI Frequency:2.4GHz Antenna Type:On-board PCB Antenna Output Power:20.5dBm Output Power:20.5dBm Voltage - Supply:3V~3.6V Voltage - Supply:3V~3.6V Receive"
+            },
+            "createTime": 1648892385,
+            "created_at": "2022-04-02 09:39:45",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "description": "Utilized IC / Part:ESP32-C3 Chip Wireless Standard:Bluetooth5.0 Interface Type:I2S\uff1bI2C\uff1bJTAG\uff1bUART\uff1bUSB\uff1bSPI Frequency:2.4GHz Antenna Type:On-board PCB Antenna Output Power:20.5dBm Output Power:20.5dBm Voltage - Supply:3V~3.6V Voltage - Supply:3V~3.6V Receive",
+            "display_title": "ESP32-C3-WROOM-02-N4_C2934560",
+            "footprint_type": 4,
+            "images": [
+                "https://alimg.szlcsc.com/upload/public/product/middle/20230107/33F962C5144DD3732F86F42D3308B694.jpg"
+            ],
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "product_code": "C2934560",
+            "project_uuid": "",
+            "source": "",
+            "symbol_type": 2,
+            "tags": {
+                "parent_tag": {
+                    "uuid": "e5850fd5582f45c4ae94ac730a5286bd",
+                    "name": "IoT/Communication Modules",
+                    "name_cn": "\u7269\u8054\u7f51/\u901a\u4fe1\u6a21\u5757"
+                },
+                "child_tag": {
+                    "uuid": "ea7d801205204a639e0a3476f21df78b",
+                    "name": "WiFi Modules",
+                    "name_cn": "WiFi\u6a21\u5757"
+                }
+            },
+            "ticket": 481,
+            "title": "esp32-c3-wroom-02-n4_c2934560",
+            "updateTime": 1660683000,
+            "updated_at": "2026-10-09 21:01:57",
+            "version": 1660683000,
+            "isFavorite": false,
+            "symbol": {
+                "uuid": "21a9682bf3aa455d992d82689b055556",
+                "display_title": "ESP32-C3-WROOM-02-N4(4MB)",
+                "title": "esp32-c3-wroom-02-n4(4mb)"
+            },
+            "footprint": {
+                "uuid": "5e4bf923d404429a8a8e2ee34fabcdf8",
+                "display_title": "BULETM-SMD_ESPRESSIF_ESP32-C3-WROOM-02-N4-4MB",
+                "title": "buletm-smd_espressif_esp32-c3-wroom-02-n4-4mb"
+            }
+        },
+        "7b53c70640fd4adf8b9bd1fd16676697": {
+            "uuid": "7b53c70640fd4adf8b9bd1fd16676697",
+            "attributes": {
+                "LCSC Part Name": "\u4e0d\u5e26\u56fa\u4ef6 \u652f\u63012.4GHz WIFI\u548c\u4f4e\u529f\u8017\u84dd\u7259\u7684MCU SoC",
+                "Supplier Part": "C2913192",
+                "Manufacturer": "ESPRESSIF(\u4e50\u946b)",
+                "Manufacturer Part": "ESP32-S3",
+                "Supplier Footprint": "QFN-56-EP(7x7)",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/ESP32-S3/3198290.html",
+                "Supplier": "LCSC",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "4d7e1e85b05e4a8cb7db7771481438a6",
+                "Designator": "U?",
+                "Footprint": "15757b50beef459687b43d4e3d79d366",
+                "3D Model": "5e52c31c41a94226a0b6dd925aa2da8d",
+                "3D Model Title": "QFN-56_L7.0-W7.0-P0.40-TL-EP4.0",
+                "3D Model Transform": "275.59,275.59,0,0,0,0,0,0,0",
+                "Frequency Range": "2.412GHz~2.484GHz",
+                "Interface": "ADC\uff1bSPI\uff1bPWM\uff1bI2C\uff1bI2S\uff1bUSB\uff1bUART",
+                "Voltage - Supply": "3V~3.6V",
+                "Applications": "WiFi",
+                "Output Power": "21dBm",
+                "Data Rate": "150Mbps",
+                "Current Of Transmitting": "340mA",
+                "Sensitivity": "-98.4dBm",
+                "Receive Current": "88mA",
+                "Typical Application Frequency": "2.4GHz",
+                "Operating Temperature": "-40\u2103~+105\u2103",
+                "Type": "transceiver",
+                "Name": "={Manufacturer Part}",
+                "Description": "Frequency Range:2.412GHz~2.484GHz Frequency Range:2.412GHz~2.484GHz Interface:ADC\uff1bSPI\uff1bPWM\uff1bI2C\uff1bI2S\uff1bUSB\uff1bUART Voltage - Supply:3V~3.6V Voltage - Supply:3V~3.6V Applications:WiFi Output Power:21dBm Data Rate:150Mbps Current Of Transmitting:340mA Sensitivity:-"
+            },
+            "createTime": 1648892341,
+            "created_at": "2022-04-02 09:39:01",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "description": "Frequency Range:2.412GHz~2.484GHz Frequency Range:2.412GHz~2.484GHz Interface:ADC\uff1bSPI\uff1bPWM\uff1bI2C\uff1bI2S\uff1bUSB\uff1bUART Voltage - Supply:3V~3.6V Voltage - Supply:3V~3.6V Applications:WiFi Output Power:21dBm Data Rate:150Mbps Current Of Transmitting:340mA Sensitivity:-",
+            "display_title": "ESP32-S3",
+            "footprint_type": 4,
+            "images": [
+                "https://alimg.szlcsc.com/upload/public/product/middle/20230106/090B56DF104CB7977B8142299A1012C8.jpg"
+            ],
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "product_code": "C2913192",
+            "project_uuid": "",
+            "source": "",
+            "symbol_type": 2,
+            "tags": {
+                "parent_tag": {
+                    "uuid": "b7174b3ad2d04d94996746c003b1ea75",
+                    "name": "RF and Wireless",
+                    "name_cn": "\u5c04\u9891\u82af\u7247/\u5929\u7ebf"
+                },
+                "child_tag": {
+                    "uuid": "2663f479f9c142f2af46750739f7ee8a",
+                    "name": "RF Transceiver ICs",
+                    "name_cn": "\u65e0\u7ebf\u6536\u53d1\u82af\u7247"
+                }
+            },
+            "ticket": 345,
+            "title": "esp32-s3",
+            "updateTime": 1660169623,
+            "updated_at": "2026-10-09 19:09:53",
+            "version": 1660169623,
+            "isFavorite": false,
+            "symbol": {
+                "uuid": "4d7e1e85b05e4a8cb7db7771481438a6",
+                "display_title": "ESP32-S3",
+                "title": "esp32-s3"
+            },
+            "footprint": {
+                "uuid": "15757b50beef459687b43d4e3d79d366",
+                "display_title": "QFN-56_L7.0-W7.0-P0.40-TL-EP4.0",
+                "title": "qfn-56_l7.0-w7.0-p0.40-tl-ep4.0"
+            }
+        },
+        "d03a4363c87f4f4d817638ac0fdbb8eb": {
+            "uuid": "d03a4363c87f4f4d817638ac0fdbb8eb",
+            "attributes": {
+                "LCSC Part Name": "E07-433M20S",
+                "Supplier Part": "C9900082527",
+                "Manufacturer": "",
+                "Manufacturer Part": "E07-433M20S",
+                "Supplier Footprint": "E07-433M20S",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "4581920d2dd1464e8a57a5205205edfb",
+                "Designator": "U?",
+                "Footprint": "e8b488f4401046db925d18bd635c443d",
+                "3D Model": "af8ddeafe85745ffa38659e8fa355c79",
+                "3D Model Title": "COMM-SMD_16P-P1.27_E07-433M20S",
+                "3D Model Transform": "708.66,1260.2337,0,0,0,0,0.004,0.002,0",
+                "Name": "={Manufacturer Part}",
+                "Description": ""
+            },
+            "createTime": 1711348806,
+            "created_at": "2024-03-25 06:40:06",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "custom_tags": "",
+            "description": "",
+            "display_title": "E07-433M20S",
+            "footprint_type": 4,
+            "images": [],
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "product_code": "C9900082527",
+            "project_uuid": "",
+            "source": "",
+            "symbol_type": 2,
+            "tags": {
+                "parent_tag": [],
+                "child_tag": []
+            },
+            "ticket": 111,
+            "title": "e07-433m20s",
+            "updateTime": 1711348806,
+            "updated_at": "2026-10-09 19:28:36",
+            "version": "",
+            "isFavorite": false,
+            "symbol": {
+                "uuid": "4581920d2dd1464e8a57a5205205edfb",
+                "display_title": "E07-433M20S",
+                "title": "e07-433m20s"
+            },
+            "footprint": {
+                "uuid": "e8b488f4401046db925d18bd635c443d",
+                "display_title": "COMM-SMD_16P-P1.27_E07-433M20S",
+                "title": "comm-smd_16p-p1.27_e07-433m20s"
+            }
+        }
+    },
+    "symbols": {
+        "6abe1dddbd3443debe9ddd7e205967c4": {
+            "uuid": "6abe1dddbd3443debe9ddd7e205967c4",
+            "createTime": 1648886433,
+            "created_at": "2022-04-02 08:00:33",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "description": "",
+            "display_title": "TS-1088-AR02016",
+            "docType": 2,
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "public": true,
+            "source": "",
+            "tags": {
+                "parent_tag": {
+                    "uuid": "398aaf995955413a925c025b1097ae45",
+                    "name": "Switches",
+                    "name_cn": "\u6309\u952e/\u5f00\u5173"
+                },
+                "child_tag": {
+                    "uuid": "deee4f5074c64ffe92e5f20293a4fc5e",
+                    "name": "Tactile Switches",
+                    "name_cn": "\u8f7b\u89e6\u5f00\u5173"
+                }
+            },
+            "ticket": 1,
+            "title": "ts-1088-ar02016",
+            "type": 2,
+            "updateTime": 1747675889,
+            "updated_at": "2026-10-17 20:33:37",
+            "version": 1648886433,
+            "std_uuid": "2cbbccf860a84ef9a9976b6bb9db0243",
+            "has_device": true,
+            "path": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "c39677ea534f42f59666fdd256c9227c": {
+            "uuid": "c39677ea534f42f59666fdd256c9227c",
+            "createTime": 1739095819,
+            "created_at": "2025-02-09 10:10:19",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "custom_tags": "",
+            "dataStrId": "https://image-pro.easyeda.com/datastr/03/86/d9/59/b7e17067658c11c0d6de108f",
+            "description": "",
+            "display_title": "UC23-0B16F00P11",
+            "docType": 2,
+            "iv": "bab36e9ff0e2882be7d4113f",
+            "key": "7f4abbedc91306e4cfaea8cf580bc71006f455cbf31448cbfb23ab63717e87e9",
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "public": true,
+            "source": "",
+            "tags": {
+                "parent_tag": {
+                    "uuid": "5d616337a922453599c372fe1949856d",
+                    "name": "Connectors",
+                    "name_cn": "\u8fde\u63a5\u5668"
+                },
+                "child_tag": {
+                    "uuid": "87fd6fd389d0473f8119678d6ad38cf9",
+                    "name": "USB Connectors",
+                    "name_cn": "USB\u8fde\u63a5\u5668"
+                }
+            },
+            "ticket": 1,
+            "title": "uc23-0b16f00p11",
+            "type": 2,
+            "updateTime": 1747967629,
+            "updated_at": "2026-10-17 19:50:14",
+            "version": 1739095819131,
+            "std_uuid": "b0036747030c44b99cd3984c2a51b2b5",
+            "has_device": true,
+            "path": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "21a9682bf3aa455d992d82689b055556": {
+            "uuid": "21a9682bf3aa455d992d82689b055556",
+            "createTime": 1648888934,
+            "created_at": "2022-04-02 08:42:14",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "description": "",
+            "display_title": "ESP32-C3-WROOM-02-N4(4MB)",
+            "docType": 2,
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "public": true,
+            "source": "",
+            "tags": {
+                "parent_tag": {
+                    "uuid": "95e1a210777243698dfdc5e10b876474",
+                    "name": "IoT/Communication Modules",
+                    "name_cn": "\u7269\u8054\u7f51/\u901a\u4fe1\u6a21\u5757"
+                },
+                "child_tag": {
+                    "uuid": "7c9bcfc10f154cb7948c3a84b4f61bd4",
+                    "name": "WiFi Modules",
+                    "name_cn": "WiFi\u6a21\u5757"
+                }
+            },
+            "ticket": 1,
+            "title": "esp32-c3-wroom-02-n4(4mb)",
+            "type": 2,
+            "updateTime": 1747074134,
+            "updated_at": "2026-10-09 21:01:57",
+            "version": 1648888934,
+            "std_uuid": "a9f5b37c24e249f7a40629a100034ab0",
+            "has_device": true,
+            "path": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "4d7e1e85b05e4a8cb7db7771481438a6": {
+            "uuid": "4d7e1e85b05e4a8cb7db7771481438a6",
+            "createTime": 1648888367,
+            "created_at": "2022-04-02 08:32:47",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "description": "",
+            "display_title": "ESP32-S3",
+            "docType": 2,
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "public": true,
+            "source": "",
+            "tags": {
+                "parent_tag": {
+                    "uuid": "f4d0826f3b284c579702bad558782f77",
+                    "name": "RF and Wireless",
+                    "name_cn": "\u5c04\u9891\u82af\u7247/\u5929\u7ebf"
+                },
+                "child_tag": {
+                    "uuid": "17aa98719bb244cbacc6109333a9430d",
+                    "name": "RF Transceiver ICs",
+                    "name_cn": "\u65e0\u7ebf\u6536\u53d1\u82af\u7247"
+                }
+            },
+            "ticket": 1,
+            "title": "esp32-s3",
+            "type": 2,
+            "updateTime": 1731669903,
+            "updated_at": "2026-10-09 19:09:53",
+            "version": 1648888367,
+            "std_uuid": "28077fb1d4c94679b295ff0b6df2bcad",
+            "has_device": true,
+            "path": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "4581920d2dd1464e8a57a5205205edfb": {
+            "uuid": "4581920d2dd1464e8a57a5205205edfb",
+            "createTime": 1711347906,
+            "created_at": "2024-03-25 06:25:06",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "custom_tags": "",
+            "description": "",
+            "display_title": "E07-433M20S",
+            "docType": 2,
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "public": true,
+            "source": "",
+            "tags": {
+                "parent_tag": [],
+                "child_tag": []
+            },
+            "ticket": 1,
+            "title": "e07-433m20s",
+            "type": 2,
+            "updateTime": 1728496999,
+            "updated_at": "2026-10-09 19:28:36",
+            "version": 1711347906690,
+            "std_uuid": "2bff45d12956401ba1b25b1288af4f2c",
+            "has_device": true,
+            "path": "0819f05c4eef4c71ace90d822a990e87"
+        }
+    },
+    "footprints": {
+        "2ec66f0773b84a52891163c4b1887931": {
+            "uuid": "2ec66f0773b84a52891163c4b1887931",
+            "createTime": 1648887127,
+            "created_at": "2022-04-02 08:12:07",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "description": "SMD;SMD,3x4mm;SW-SMD_L3.9-W3.0-P4.45;SW-SMD",
+            "display_title": "SW-SMD_L3.9-W3.0-P4.45",
+            "docType": 4,
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "public": true,
+            "source": "",
+            "tags": {
+                "parent_tag": {
+                    "uuid": "b1ffef1b3c8c496aaf354697c41f3c02",
+                    "name": "SW-SMD",
+                    "name_cn": ""
+                },
+                "child_tag": []
+            },
+            "ticket": 2,
+            "title": "sw-smd_l3.9-w3.0-p4.45",
+            "type": 4,
+            "updateTime": 1766729599,
+            "updated_at": "2025-12-26 06:15:03",
+            "version": 1766729703849,
+            "std_uuid": "6200581e048848138c6a279857b8523f",
+            "model_3d": {
+                "title": "SW-SMD_L3.9-W2.9-H2.0-LS4.8",
+                "uri": "305d1c5953df46c2be38ec48c2aa1876",
+                "transform": "188.976,114.174,0,0,0,0,0,0,0"
+            },
+            "dataStrId": "https://image-pro.easyeda.com/datastr/64/92/27/af/a8d4345549eec1af4084a5cf",
+            "iv": "4d14c16cb06d20374516e4df",
+            "key": "033572e83feec4298c0ffc7f4f35ba535e2aa16c3ee41fcb089163a340870c15",
+            "has_device": true,
+            "path": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "4fe7dc05b8d3420d8a3a8dc8bcf6da50": {
+            "uuid": "4fe7dc05b8d3420d8a3a8dc8bcf6da50",
+            "createTime": 1739067619,
+            "created_at": "2025-02-09 02:20:19",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "custom_tags": "",
+            "dataStrId": "https://image-pro.easyeda.com/datastr/10/f9/bb/60/b30220d9d930480af0758bc3",
+            "description": "",
+            "display_title": "USB-C-TH_UC23-0B16F00P11",
+            "docType": 4,
+            "iv": "a08d77c7a816b3a6aec8e522",
+            "key": "755b5ef13ceabba3e7cc7a95f837ea728e0a17fd6829cbd9eda8e56b4071cd14",
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "public": true,
+            "source": "",
+            "tags": {
+                "parent_tag": {
+                    "uuid": "124e1fd7a3bb4d2fa258f78bd2822bcb",
+                    "name": "USB-C-TH",
+                    "name_cn": ""
+                },
+                "child_tag": []
+            },
+            "ticket": 1,
+            "title": "usb-c-th_uc23-0b16f00p11",
+            "type": 4,
+            "updateTime": 1747701938,
+            "updated_at": "2025-05-20 00:50:17",
+            "version": 1739067619757,
+            "std_uuid": "848c85004668474ba89fe26c4032e9f8",
+            "model_3d": {
+                "title": "USB-C-TH_UC23-0B16F00P11",
+                "uri": "da83e1dccef046bbaf5f6d855cfce5cd",
+                "transform": "351.9678,375.69878,0,0,0,0,0.002,-68.581,-98.425"
+            },
+            "has_device": true,
+            "path": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "5e4bf923d404429a8a8e2ee34fabcdf8": {
+            "uuid": "5e4bf923d404429a8a8e2ee34fabcdf8",
+            "createTime": 1648888934,
+            "created_at": "2022-04-02 08:42:14",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "description": ";VFQFN-32-EP;\u6a21\u5757",
+            "display_title": "BULETM-SMD_ESPRESSIF_ESP32-C3-WROOM-02-N4-4MB",
+            "docType": 4,
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "public": true,
+            "source": "",
+            "tags": {
+                "parent_tag": {
+                    "uuid": "0be007c8bee44c4f80fb3b37b5058f87",
+                    "name": "BULETM-SMD",
+                    "name_cn": ""
+                },
+                "child_tag": []
+            },
+            "ticket": 1,
+            "title": "buletm-smd_espressif_esp32-c3-wroom-02-n4-4mb",
+            "type": 4,
+            "updateTime": 1646533227,
+            "updated_at": "2025-01-08 03:09:02",
+            "version": 1648888934,
+            "std_uuid": "ab901810668e4ba2b431728512d738d6",
+            "model_3d": {
+                "title": "BULETM-SMD_ESPRESSIF_ESP32-C3-WROOM-02-N4-4MB",
+                "uri": "135cc61ed23e4cbe80ba2da6966e1a82",
+                "transform": "709.4474,787.4,0,0,0,0,-0.001,122.048,0"
+            },
+            "has_device": true,
+            "path": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "15757b50beef459687b43d4e3d79d366": {
+            "uuid": "15757b50beef459687b43d4e3d79d366",
+            "createTime": 1648887162,
+            "created_at": "2022-04-02 08:12:42",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "description": ";QFN-56-EP(7x7);LQFN-56_EP_7.0x7.0x0.4P;QFN-56(7x7);QFN-56_L7.0-W7.0-P0.40-TL-EP4.0;SMD;VFQFN-56-EP;QFN56-7*7;QFN56-7*7-0.4;LGA56 (7x7mm);LGA56_7X7;QFN-56;LGA-56_7X7",
+            "display_title": "QFN-56_L7.0-W7.0-P0.40-TL-EP4.0",
+            "docType": 4,
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC",
+                "avatar": "/images/lcsc.png"
+            },
+            "public": true,
+            "source": "",
+            "tags": {
+                "parent_tag": {
+                    "uuid": "d9f394438db14a1c90894de4ce332fd0",
+                    "name": "QFN-56",
+                    "name_cn": ""
+                },
+                "child_tag": []
+            },
+            "ticket": 1,
+            "title": "qfn-56_l7.0-w7.0-p0.40-tl-ep4.0",
+            "type": 4,
+            "updateTime": 1689212848,
+            "updated_at": "2025-01-08 02:32:27",
+            "version": 1648887162,
+            "std_uuid": "a2c77697c4f2423d9c27e20724fa2168",
+            "model_3d": {
+                "title": "QFN-56_L7.0-W7.0-P0.40-TL-EP4.0",
+                "uri": "5e52c31c41a94226a0b6dd925aa2da8d",
+                "transform": "275.59,275.59,0,0,0,0,0,0,0"
+            },
+            "has_device": true,
+            "path": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "e8b488f4401046db925d18bd635c443d": {
+            "uuid": "e8b488f4401046db925d18bd635c443d",
+            "createTime": 1691037304,
+            "created_at": "2023-08-03 04:35:04",
+            "creator": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "custom_tags": "",
+            "description": ";SMD,32x18mm",
+            "display_title": "COMM-SMD_16P-P1.27_E07-433M20S",
+            "docType": 4,
+            "modifier": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "owner": {
+                "uuid": "0819f05c4eef4c71ace90d822a990e87",
+                "username": "LCSC",
+                "nickname": "LCSC"
+            },
+            "public": true,
+            "source": "",
+            "tags": {
+                "parent_tag": {
+                    "uuid": "239d3aa420d347a5ab464f66732563c2",
+                    "name": "COMM-SMD",
+                    "name_cn": ""
+                },
+                "child_tag": []
+            },
+            "ticket": 1,
+            "title": "comm-smd_16p-p1.27_e07-433m20s",
+            "type": 4,
+            "updateTime": 1708931239,
+            "updated_at": "2025-01-08 03:44:32",
+            "version": 1691037304422,
+            "std_uuid": "0f02d3d5c3a7413581f51f775670d0bc",
+            "model_3d": {
+                "title": "COMM-SMD_16P-P1.27_E07-433M20S",
+                "uri": "af8ddeafe85745ffa38659e8fa355c79",
+                "transform": "708.66,1260.2337,0,0,0,0,0.004,0.002,0"
+            },
+            "has_device": true,
+            "path": "0819f05c4eef4c71ace90d822a990e87"
+        }
+    }
+}

@@ -1,3 +1,5 @@
 (fp_lib_table
-  (lib (name "EasyEDA_Lib")(type "EasyEDA / JLCEDA Pro")(uri "${KIPRJMOD}/EasyEDA_Lib/EasyEDA_Lib.elibz")(options "")(descr ""))
+	(version 7)
+	(lib (name "EasyEDA_Lib") (type "EasyEDA / JLCEDA Pro") (uri "${KIPRJMOD}/EasyEDA_Lib/EasyEDA_Lib.elibz") (options "") (descr ""))
+	(lib (name "LCSCParts") (type "KiCad") (uri "D:/Source/LCSC_Parts/LCSCParts.pretty") (options "") (descr ""))
 )

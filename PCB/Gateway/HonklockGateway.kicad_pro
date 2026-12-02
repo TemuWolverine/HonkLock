@@ -99,7 +99,7 @@
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
-        "hole_to_hole": "warning",
+        "hole_to_hole": "ignore",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -162,7 +162,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -501,7 +501,9 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
+    "pinned_footprint_libs": [
+      "LCSCParts"
+    ],
     "pinned_symbol_libs": []
   },
   "meta": {
@@ -686,7 +688,7 @@
         "uuid": "17d32593-1410-4f8b-9a65-52b35e941e82"
       }
     ],
-    "used_designators": "U1-4,J1,R1-7,#PWR1-23,C1-9,SW1-4,USB1-2",
+    "used_designators": "U1-4,J1,R1-8,#PWR1-23,#PWR31,LED1,C1-12,SW1-4,USB1-2",
     "variants": []
   },
   "sheets": [
